@@ -1,0 +1,12 @@
+bounds [2, 2, 2] period 4 attained [2, 1, 2] OK
+bounds [3, 3, 3, 3] period 16 attained [3, 3, 3, 2] OK
+bounds [4, 4, 4, 4, 4, 4, 4] period 8 attained [2, 2, 4, 1, 4, 2, 2] OK
+bounds [5, 5, 5, 5, 5, 5, 5, 5, 5, 5] period 48 attained [5, 5, 5, 4, 4, 3, 5, 2, 4, 4] OK
+bounds [2, 2, 4, 2] period 8 attained [2, 2, 4, 1] OK
+bounds [4, 2, 2, 2] period 8 attained [4, 2, 2, 1] OK
+bounds [2, 4, 3, 2] period 24 attained [2, 4, 3, 2] OK
+bounds [3, 3, 3, 2] period 16 attained [3, 3, 3, 2] OK
+bounds [2, 6, 2, 3] period 24 attained [2, 6, 2, 3] OK
+bounds [3, 4, 2, 4] period 48 attained [3, 4, 2, 4] OK
+bounds [3, 5, 2, 3] period 48 attained [3, 5, 2, 3] OK
+ALL OK
