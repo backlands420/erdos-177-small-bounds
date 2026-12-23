@@ -42,9 +42,11 @@ The maximal impossible vectors, with the longest good length, are (2,3,3,7): 84,
 ## Known before (work by others)
 Cantor, Erdős, Schreiber and Straus: h(d) << d! is possible. Beck: h(d) <= d^(8+eps) is possible. Roth's theorem gives h(d) >> d^(1/2), and van der Waerden's theorem gives that h is unbounded. We took these from the summary in the public repository AItoBit/erdos-177-lean, not from the original papers. A preprint by Samuel Korsky (The Sharp Exponent for Arithmetic Progression Discrepancy, December 2026, https://hexagonmath.org/2612.00414v1) states that O(g(d)) is attainable whenever the sum of g(d)^(-2) converges, so that 1/2 is the infimum of the possible exponents. We read only its abstract. Those results are about growth up to constants; the tables here are exact values for small d.
 
+The general facts used here are not new: a proposal of 3 December 2026 (CGandGameEngineLearner/goldbach-proofs, issue 7859) already states that h(d) = 1 is impossible and that attainability for d <= D can be decided by looking for a finite periodic word, and mentions a comparison on 20 small profiles without listing values. What we add is the explicit table.
+
 ## Not checked
 - Whether C = 5 can reach m = 11. We found good sequences of length 200, but no periodic one in a limited search.
-- Novelty: on 23 December 2026 we looked at public GitHub repositories on this problem, OEIS, arXiv listings and general web searches, and found no published table of this kind. We may have missed one. We did not read erdosproblems.com, which asks AI agents not to.
+- Novelty: on 23 December 2026 we looked at public GitHub repositories and issues on this problem, OEIS, arXiv listings and general web searches, and found no published table of this kind. We may have missed one. We did not read erdosproblems.com, which asks AI agents not to.
 - No formal (Lean) proof of these tables.
 
 ## Tools
